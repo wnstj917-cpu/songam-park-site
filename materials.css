@@ -1,0 +1,14 @@
+﻿.archive-intro { margin-top: 20px; }
+.archive-notice { margin-top: 10px; color: var(--muted); }
+#main > .section-heading h1 { font-size: clamp(2.4rem, 6vw, 4rem); }
+.archive-nav { gap: 8px; }
+.archive-nav a { padding: 8px 14px; background: var(--wash); border: 1px solid var(--line); }
+.archive-group { margin-top: 42px; scroll-margin-top: 20px; }
+.archive-group h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); margin-bottom: 14px; }
+.archive-group details { border-top: 1px solid var(--line); }
+.archive-group details:last-child { border-bottom: 1px solid var(--line); }
+.archive-group summary { padding: 13px; cursor: pointer; font-weight: 700; }
+.archive-group summary:hover, .archive-group details[open] summary { background: var(--wash); }
+.slide-number { display: inline-block; min-width: 2.5rem; margin-left: .5rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.slide-image { display: block; margin: 12px 0 20px; }
+.slide-image img { height: auto; }
